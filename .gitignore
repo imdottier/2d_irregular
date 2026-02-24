@@ -1,0 +1,24 @@
+logs/
+plots/
+solutions/
+
+.vscode/
+.venv/
+
+__pycache__/
+
+parse_nesting_data
+
+2d_irregular/
+
+logs_*/
+
+*plots/
+test_*/
+
+tuning_*.csv
+tuning_*.png
+tuning_*.txt
+
+# exec file
+batch_solver
